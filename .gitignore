@@ -1,0 +1,12 @@
+bin/
+*.der
+*.pem
+*.key
+developer_key
+developer_key.*
+.DS_Store
+art/preview/
+__pycache__/
+*.pyc
+art/thumb_cells.txt
+nohup.out

@@ -1,0 +1,4 @@
+<fonts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <font id="dot_hour" filename="dot_hour.fnt" antialias="false" />
+    <font id="dot_sec" filename="dot_sec.fnt" antialias="false" />
+</fonts>

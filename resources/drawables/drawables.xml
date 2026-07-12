@@ -1,0 +1,38 @@
+<drawables xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://developer.garmin.com/downloads/connect-iq/resources.xsd">
+    <bitmap id="LauncherIcon" filename="launcher_icon.svg" dithering="none" />
+
+    <bitmap id="side_a_r" filename="pup_chunk_side_a_r.png" dithering="none" />
+    <bitmap id="side_a_l" filename="pup_chunk_side_a_l.png" dithering="none" />
+    <bitmap id="side_b_r" filename="pup_chunk_side_b_r.png" dithering="none" />
+    <bitmap id="side_b_l" filename="pup_chunk_side_b_l.png" dithering="none" />
+    <bitmap id="idle_a_r" filename="pup_chunk_idle_a_r.png" dithering="none" />
+    <bitmap id="idle_a_l" filename="pup_chunk_idle_a_l.png" dithering="none" />
+    <bitmap id="idle_b_r" filename="pup_chunk_idle_b_r.png" dithering="none" />
+    <bitmap id="idle_b_l" filename="pup_chunk_idle_b_l.png" dithering="none" />
+    <bitmap id="happy_a_r" filename="pup_chunk_happy_a_r.png" dithering="none" />
+    <bitmap id="happy_a_l" filename="pup_chunk_happy_a_l.png" dithering="none" />
+    <bitmap id="happy_b_r" filename="pup_chunk_happy_b_r.png" dithering="none" />
+    <bitmap id="happy_b_l" filename="pup_chunk_happy_b_l.png" dithering="none" />
+    <bitmap id="dance_a" filename="pup_chunk_dance_r.png" dithering="none" />
+    <bitmap id="dance_b" filename="pup_chunk_dance_l.png" dithering="none" />
+    <bitmap id="front" filename="pup_chunk_front_r.png" dithering="none" />
+    <bitmap id="angry_a" filename="pup_chunk_angry_a_r.png" dithering="none" />
+    <bitmap id="angry_b" filename="pup_chunk_angry_b_r.png" dithering="none" />
+    <bitmap id="sleep_a" filename="pup_chunk_sleep_a_r.png" dithering="none" />
+    <bitmap id="sleep_b" filename="pup_chunk_sleep_b_r.png" dithering="none" />
+    <bitmap id="peek_open" filename="pup_chunk_peek_open_r.png" dithering="none" />
+    <bitmap id="peek_blink" filename="pup_chunk_peek_blink_r.png" dithering="none" />
+    <bitmap id="peek_mad" filename="pup_chunk_peek_mad_r.png" dithering="none" />
+
+    <bitmap id="bubble" filename="pup_bubble_tall_r.png" dithering="none" />
+    <bitmap id="emo_barbell" filename="pup_emo_barbell_w_r.png" dithering="none" />
+    <bitmap id="emo_dumbbell" filename="pup_emo_dumbbell_w_r.png" dithering="none" />
+    <bitmap id="emo_thumb" filename="pup_emo_thumb2_r.png" dithering="none" />
+    <bitmap id="emo_smile" filename="pup_emo_smile_w_r.png" dithering="none" />
+    <bitmap id="emo_sad" filename="pup_emo_sad_w_r.png" dithering="none" />
+    <bitmap id="emo_lift_a" filename="pup_emo_lift_a_w_r.png" dithering="none" />
+    <bitmap id="emo_lift_b" filename="pup_emo_lift_b_w_r.png" dithering="none" />
+    <bitmap id="emo_heart" filename="pup_emo_heart_w_r.png" dithering="none" />
+    <bitmap id="emo_zzz" filename="pup_emo_zzz_w_r.png" dithering="none" />
+    <bitmap id="icon_man" filename="pup_icon_man2_r.png" dithering="none" />
+</drawables>
